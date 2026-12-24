@@ -1,21 +1,29 @@
-# lfo-bleak — THE BLEAK overlay
+# lfo-bleak
 
-Client-side Drawing overlay + WindUI menu for **THE BLEAK** (`placeId 127962920034579`).
+THE BLEAK utility - full overlay: ESP, taser aimbot, map ESP, coin collector, gate helper, Bleak assist, movement, and HUD.
+
+## Loadstring
 
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/levifto1120/lfo-bleak/main/bleak.lua"))()
 ```
 
-Toggle menu: **RightShift**. Unload is in the menu header.
-
 ## Features
-- **ESP**: Bleak + Survivor boxes, names, distance, tracers, health, role tag, status, radar, FOV circle
-- **Aimbot**: taser target lock on Bleak, smoothing, prediction, FOV, visibility check, auto-shoot, triggerbot
-- **Map ESP**: Gates (open/closed state), Doors, Taser pickups, Coins, Pickups, Spawns, MonsterSpawn
-- **Coin collector**: auto-collect via `Remotes.Coin` within range
-- **Gate helper**: auto-close a gate while near the Bleak
-- **Bleak assist**: lunge aimbot, auto-grab/carry, charge/throw helpers (Monster role only)
-- **Movement**: speed/jump multipliers, infinite dive, no ragdoll, freecam, fullbright, camera zoom
-- **HUD / round**: role notifier, round timer, survivors left, spectator ESP, configs + Unload
 
-Obfuscated build only; readable source is kept local.
+- ESP tab: ESP Master with Bleak ESP, Survivor ESP, Boxes, Names, Distance, Health Bar, Tracers, Role Tag (BLEAK / SURVIVOR), Status (dead, ghost, holding, grabbed, downed, charge, taser), Closest First, Max Distance, Box / Tracer Thickness, Radar + Radar Range, FOV Circle + FOV Opacity
+- Taser tab: Aimbot with Aim Key (click the row, then press any key or mouse button), Smoothing, Aimbot FOV, Prediction, Max Distance, Visibility Check, Auto Shoot; Triggerbot with Trigger Key, Trigger Radius, Always Shoot
+- Map ESP section: Gates and Doors (OPEN / SHUT state), Tasers (live pickups), Taser Spots, Coins, Pickups, Spawns / Exits, Bleak Spawn, Labels, Route Lines, Max Distance, Route Thickness
+- Gate Helper: Auto-Close Near Bleak toggle + Close Radius slider
+- Coin Collector: Pickup Range slider (collects nearby coins via `Remotes.Coin`)
+- Bleak tab: Bleak Assist Master with Auto Lunge + Lunge Vis Check + Lunge Range, Auto Grab + Grab Range, Auto Charge, Auto Throw + Throw Power + Throw Range, Auto Unique
+- Move tab: Speed Multiplier on `BaseSpeed`, Jump Power, Infinite Dive, No Ragdoll, Fullbright, Max Zoom (`CameraMaxZoomDistance`), Freecam + Freecam Speed slider + Freecam Toggle Key
+- Round tab: HUD Overlay with Role Notifier, Round Timer, Survivors Left, Spectate ESP
+- Config tab: Auto Load Config, Config Name, Saved Configs dropdown, Save / Load / Delete / Refresh, Unload Script
+- Mouse unlocks while the menu is open and restores the game's cursor when closed
+- Reload-safe: prefs carry across reloads, old wrappers go passthrough
+
+## Controls
+
+- RightShift - show / hide panel
+- Top-right X - unloads the script
+- Config -> Unload Script - unloads from the menu
